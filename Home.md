@@ -112,6 +112,7 @@ Feature/home/card-slider/Hong
 #### 클래스 명명 규칙 
 표기법: 케밥 케이스(kebab-case) + 소문자 사용. (예: product-card)  
 주요 컴포넌트 접두사/접미사:  
+- 프로젝트의 기본 레이아웃 계층구조는 Wrapper > Container > List/Card > Item으로 설정하고, 계층 관계를 쉽게 알 수 있게 이름을 구체적으로 적습니다.
 - 목록 컨테이너 (`<ul>`, `<ol>`, `<dl>`): list-[역할] (예: list-products)  
 - 목록 아이템 (`<li>`, `<dt>`, `<dd>`): item-[역할] (예: item-product)  
 - 버튼 (`<button>`, `<a>`): btn-[종류] (예: btn-outline)  
