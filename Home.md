@@ -1,3 +1,5 @@
+![구조119](src/assets/image.gif)
+
 ## 팀원 소개 
 
 | 이름 | 역할 | MBTI     |
